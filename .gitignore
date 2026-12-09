@@ -10,3 +10,5 @@ DATA_PP
 .ipynb_checkpoints/
 Models/ResNetkNN/*.npy
 *.npy
+__pycache__
+*.zip

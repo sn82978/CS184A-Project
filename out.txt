@@ -1,0 +1,25 @@
+Models
+├── CNN
+│   ├── best_cnn.pth
+│   ├── best_cnn_baseline.pth
+│   └── train_cnn.ipynb
+├── ResNetkNN
+│   ├── embeddings.npy
+│   ├── get_embeddings.ipynb
+│   ├── paths.npy
+│   ├── resnet50_features.onnx
+│   ├── resnet50_features.onnx.data
+│   ├── val_embeddings.npy
+│   └── val_paths.npy
+└── ViT
+    ├── best_vit.pt
+    ├── confusion_matrix.csv
+    ├── confusion_matrix.png
+    ├── history.json
+    ├── output_loss.png
+    ├── run_vit.sh
+    ├── test_report.txt
+    ├── train.log
+    └── train_vit.py
+
+4 directories, 19 files

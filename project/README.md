@@ -46,11 +46,11 @@ GitHub Repository URL: https://github.com/sn82978/CS184A-Project
 
 ### ViT Hyperparameter Tuning Results
 
-- `src/ViT/vit_sweep/lr_1e-5/`: results for learning rate 0.00001.
-- `src/ViT/vit_sweep/lr_2e-5/`: results for learning rate 0.00002.
-- `src/ViT/vit_sweep/lr_3e-5_BEST/`: results for learning rate 0.00003, which achieved the highest validation macro F1-score (0.6651).
-- `src/ViT/vit_sweep/lr_5e-5/`: results for learning rate 0.00005.
-- `src/ViT/vit_sweep/lr_1e-4/`: results for learning rate 0.0001.
+- `src/ViT/vit_sweep/lr_1e-5/`: results for learning rate 0.00001. The pt file is not included since it was too big.
+- `src/ViT/vit_sweep/lr_2e-5/`: results for learning rate 0.00002. The pt file is not included since it was too big.
+- `src/ViT/vit_sweep/lr_3e-5_BEST/`: results for learning rate 0.00003, which achieved the highest validation macro F1-score (0.6651). The pt file is not included since it was too big.
+- `src/ViT/vit_sweep/lr_5e-5/`: results for learning rate 0.00005. The pt file is not included since it was too big.
+- `src/ViT/vit_sweep/lr_1e-4/`: results for learning rate 0.0001. The pt file is not included since it was too big.
 
 Each learning rate directory contains the following files:
 

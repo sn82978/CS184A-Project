@@ -1,5 +1,7 @@
 # Detecting Abnormal Bone Marrow Cells with Computer Vision (Group 3)
 
+GitHub Repository URL: https://github.com/sn82978/CS184A-Project
+
 - `README.md` - this file, one line per file in project/.
 - `project.ipynb` - demo notebook: loads the saved ViT, ResNet50+kNN and CNN models, predicts on one test image per class, and shows the ViT's full test-set results.
 - `project.html` - HTML export of `project.ipynb` with all cell outputs.

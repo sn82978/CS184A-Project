@@ -2,6 +2,8 @@
 # Learning-rate sweep. Does NOT touch train_vit.py or $PROJECT/vit_results.
 # Each LR writes to its own folder: $PROJECT/vit_sweep/lr_<LR>/
 # nohup bash run_vit_sweep.sh > vit_sweep_nohup.log 2>&1 &
+# Ran this on NVIDIA L4 GPU
+
 PROJECT=/shareddata/shreya/vit
 export DATA_ROOT=$PROJECT
 export HF_HOME=$PROJECT/hf_cache

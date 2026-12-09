@@ -1,0 +1,11 @@
+{
+  "lr": 3e-05,
+  "pretrained": true,
+  "augment": true,
+  "epochs": 10,
+  "batch_size": 32,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "best_val_macro_f1": 0.6651290228622625,
+  "best_epoch": 10
+}
